@@ -43,7 +43,7 @@ public:
 		temp = rand() % 100;
 		while (temp <= zero || temp >= size) { temp = rand() % 100; }
 	}
-
+	//./////
 	void dra() {
 		for (size_t i = 0; i < width; ++i) {
 			for (size_t j = 0; j < height; ++j) {
@@ -156,7 +156,7 @@ int main() {
 	sprite.setTexture(texfon);
 	sf::Music music;
 	if (!music.openFromFile("Sound/df.ogg")) {
-		std::cerr << "Ошибка загрузки!" << std::endl;
+		std::cerr << "пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ!" << std::endl;
 		return -1;
 	}
 
@@ -229,11 +229,11 @@ int main() {
 int main() {
 	sf::Music music;
 	if (!music.openFromFile("Sound/df.ogg")) {
-		std::cerr << "Ошибка загрузки!" << std::endl;
+		std::cerr << "пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ!" << std::endl;
 		return -1;
 	}
 	music.play();
-	while (true) {} // Задержка для воспроизведения музыки
+	while (true) {} // пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅ
 	return 0;
 }
 */
@@ -263,7 +263,7 @@ public:
 
 sf::Sprite SetSprite(sf::Sprite sprite, sf::Texture texture, std::string path) {
 	if (!texture.loadFromFile(path)) {
-		std::cerr << "Ошибка загрузки!" << std::endl;
+		std::cerr << "пїЅпїЅпїЅпїЅпїЅпїЅ пїЅпїЅпїЅпїЅпїЅпїЅпїЅпїЅ!" << std::endl;
 	}
 	sprite.setTexture(texture);
 	return sprite;
