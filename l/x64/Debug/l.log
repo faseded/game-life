@@ -1,0 +1,12 @@
+﻿  GameEngine.cpp
+  logic.cpp
+  main.cpp
+C:\Users\PC\source\repos\study\l\main.cpp(25,143): warning C4244: аргумент: преобразование "float" в "const unsigned __int64", возможна потеря данных
+C:\Users\PC\source\repos\study\l\main.cpp(25,180): warning C4244: аргумент: преобразование "float" в "const unsigned __int64", возможна потеря данных
+C:\Users\PC\source\repos\study\l\main.cpp(25,106): warning C4244: аргумент: преобразование "float" в "const unsigned __int64", возможна потеря данных
+C:\Users\PC\source\repos\study\l\main.cpp(25,158): warning C4244: аргумент: преобразование "float" в "const unsigned __int64", возможна потеря данных
+C:\Users\PC\source\repos\study\l\main.cpp(89,33): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\PC\source\repos\study\l\main.cpp(89,30): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+C:\Users\PC\source\repos\study\l\main.cpp(150,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Создание кода...
+  l.vcxproj -> C:\Users\PC\source\repos\study\l\x64\Debug\l.exe
