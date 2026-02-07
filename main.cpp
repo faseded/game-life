@@ -30,7 +30,7 @@ public:
 			}
 		}
 	}
-
+	//
 	void set(std::vector<std::vector<sf::RectangleShape>>& sq, size_t i, size_t j) {
 		sq[i][j].setOutlineColor(sf::Color(78, 87, 84));
 		sq[i][j].setOutlineThickness(1.f);
